@@ -16,8 +16,17 @@ scanf("%d",&n);
 int r;
 printf("Enter the number : ");
 scanf("%d",&r);
-int ans;
-ans = ncr(n,r);
-printf("%d",ans);
-return 0;
+for(int i = 0;i<=n;i++){
+    for(int z = 0 ; z < r - i  ; z++){
+        printf("  ");
+    }
+    for(int j = 0;j<=i;j++){
+      int ans;
+      ans = ncr(i,j);
+      printf(" %d  ",ans);
+    }
+    printf("\n");
+}
+
+ return 0;
 }
