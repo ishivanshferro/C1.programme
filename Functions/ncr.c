@@ -18,7 +18,7 @@ printf("Enter the number : ");
 scanf("%d",&r);
 for(int i = 0;i<=n;i++){
     for(int z = 0 ; z < r - i  ; z++){
-        printf("  ");
+        printf("  ");                                                     
     }
     for(int j = 0;j<=i;j++){
       int ans;
