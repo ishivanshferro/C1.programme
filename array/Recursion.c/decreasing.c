@@ -12,16 +12,31 @@
 //     greeting(n);
 //     return 0;
 // }
+// #include<stdio.h>
+// void greeting(int x){
+//     if(x==0) return;
+//     printf("Good Morning\n");
+//     greeting(x-1);
+//     return;
+// }
+// int main(){
+//     int n;
+//     printf("Enter the number : ");
+//     scanf("%d",&n);
+//     greeting(n);
+//     return 0;
+// }
 #include<stdio.h>
-void greeting(int x){
-    if(x==0) return;
-    printf("Good Morning\n");
-    return greeting(x-1);
-}
+void decreasingfunction(int a){
+    if(a==0) return;
+   printf("%d\n",a);
+   decreasingfunction(a-1);
+   return;
+} 
 int main(){
-    int n;
+    int x;
     printf("Enter the number : ");
-    scanf("%d",&n);
-    greeting(n);
+    scanf("%d",&x);
+    decreasingfunction(x);
     return 0;
 }
